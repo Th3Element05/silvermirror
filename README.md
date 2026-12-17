@@ -8,7 +8,7 @@ I also wanted to include a new post-game storyline in Johto, as a mirror to the 
 
 ![box-art](https://github.com/Th3Element05/silvermirror/blob/master/Screenshots/silvermirror-box.png)  
 
-## Version 1.2.3 (Current Release)
+## Version 1.2.3 (Pending Release)
 
 Version 1.2.3 should be compatible with saves from v1.2.0 and higher.  
 **I recommend making a backup of your save file anyway, just in case.**  
