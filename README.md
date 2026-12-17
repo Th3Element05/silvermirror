@@ -8,18 +8,18 @@ I also wanted to include a new post-game storyline in Johto, as a mirror to the 
 
 ![box-art](https://github.com/Th3Element05/silvermirror/blob/master/Screenshots/silvermirror-box.png)  
 
-## Version 1.2.2 (Current Release)
+## Version 1.2.3 (Current Release)
 
-Version 1.2.2 should be compatible with saves from v1.2.0 and higher.  
+Version 1.2.3 should be compatible with saves from v1.2.0 and higher.  
 **I recommend making a backup of your save file anyway, just in case.**  
 
- - [Current Release (github)](https://github.com/Th3Element05/silvermirror/releases/tag/v1.2.2)  
+ - [Current Release (github)](https://github.com/Th3Element05/silvermirror/releases/tag/v1.2.3)  
  - [Available on HackDex](https://www.hackdex.app/hack/pokemon-silver-mirror)  
 
-### __Version 1.2.2 Changelog:__  
-- Gave more Pokémon compatibility with False Swipe TM.  
-- Fixed other TM compatibility inconsistencies.  
-- Removed lz.mk rules from Makefile.  
+### __Version 1.2.3 Changelog:__  
+- Odds of catching Pokérus were too high, reduced to 1/4096 (to match unboosted shiny odds).  
+
+- [Full Changelog History](https://github.com/Th3Element05/silvermirror/blob/master/CHANGELOG.md)  
 
 ---  
 

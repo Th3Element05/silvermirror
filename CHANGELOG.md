@@ -1,5 +1,10 @@
 # CHANGELOG History
 
+### __Version 1.2.3 Changelog:__  
+- Odds of catching Pokérus were too high, reduced to 1/4096 (to match unboosted shiny odds).  
+
+---  
+
 ### __Version 1.2.2 Changelog:__  
 - Gave more Pokémon compatibility with False Swipe TM.  
 - Fixed other TM compatibility inconsistencies.  

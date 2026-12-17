@@ -26,7 +26,7 @@ GivePokerusAndConvertBerries:
 	and a
 	ret nz
 	ldh a, [hRandomSub]
-	cp 64 ;3
+	cp 16  ; 16/65536 chance (1/4096, 0.0244%)
 	ret nc ; 3/65536 chance (00 00, 00 01 or 00 02)
 	ld a, [wPartyCount]
 	ld b, a
